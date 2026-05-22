@@ -2,9 +2,9 @@ import { useState, useEffect, useRef } from "react";
 import { User, ShieldCheck, Cpu, Network, Sparkles } from "lucide-react";
 
 const navLinks = [
-  { label: "Features", href: "#features", icon: Sparkles },
-  { label: "Pricing", href: "#pricing", icon: Cpu },
-  { label: "Contact", href: "#contact", icon: Network },
+  { label: "Features", href: "/#features", icon: Sparkles },
+  { label: "Pricing", href: "/#pricing", icon: Cpu },
+  { label: "Contact", href: "/#contact", icon: Network },
 ];
 
 export default function Navbar() {
@@ -191,13 +191,14 @@ export default function Navbar() {
 
               {/* CTA Button (Shield) */}
               <div className="relative group mt-2 z-20 shrink-0">
-                <button 
-                  title="LVRA Vision X" 
+                <a
+                  href="/Product"
                   onClick={() => setMobileMenuOpen(false)}
+                  title="LVRA Vision X"
                   className="w-12 h-12 rounded-full bg-primary flex items-center justify-center text-background hover:scale-105 transition-all shadow-[0_0_20px_rgba(79,124,255,0.5)]"
                 >
                   <ShieldCheck size={20} />
-                </button>
+                </a>
                 <span className="absolute right-full mr-4 top-1/2 -translate-y-1/2 px-3 py-1.5 rounded-lg text-[9px] uppercase font-bold tracking-widest bg-background/95 text-foreground border border-white/10 opacity-0 pointer-events-none group-hover:opacity-100 group-hover:translate-x-0 translate-x-2 transition-all duration-300 backdrop-blur-md shadow-lg whitespace-nowrap z-50">
                   LVRA Vision X
                 </span>
@@ -234,7 +235,7 @@ export default function Navbar() {
 
           {/* ─── Capsule 3: CTA Button ─── */}
           <div className={`${capsule} flex items-center gap-2 px-2 py-1.5 shrink-0`}>
-            <button className="navbar-btn font-sans">
+            <a href="/Product" className="navbar-btn font-sans">
               <span className="text_button">LVRA Vision X</span>
               <div className="dots_border"></div>
               
@@ -244,7 +245,7 @@ export default function Navbar() {
                 <path className="path" d="M17 12L18.1 14.6L20.7 15.7L18.1 16.8L17 19.4L15.9 16.8L13.3 15.7L15.9 14.6Z" />
                 <path className="path" d="M12 4L12.8 5.9L14.7 6.7L12.8 7.5L12 9.4L11.2 7.5L9.3 6.7L11.2 5.9Z" />
               </svg>
-            </button>
+            </a>
 
             {/* Mobile hamburger */}
             <button 

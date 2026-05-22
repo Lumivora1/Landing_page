@@ -124,8 +124,8 @@ export default function Hero() {
               Transform prompts, ideas, and creative intent into intelligent visual systems powered by multimodal AI.
             </p>
             <div className="animate-fade-up mt-10 flex flex-col items-center justify-center gap-8 sm:flex-row" style={{ animationDelay: "400ms" }}>
-              <UiverseButton text="EXPLORE" size="lg" />
-              <UiverseButton text="ARCHITECT" size="lg" />
+              <UiverseButton text="EXPLORE" size="lg" onClick={() => window.location.href = "/Product"} />
+              <UiverseButton text="ARCHITECT" size="lg" onClick={() => window.location.href = "/Product"} />
             </div>
 
             {/* Scroll cue */}
